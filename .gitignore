@@ -4,6 +4,7 @@ bin/
 node_modules/
 *.pdf
 *.html
+!internal/blueprint/assets/*.css
 *.css
 *.js
 *.svg
